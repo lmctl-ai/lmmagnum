@@ -11,6 +11,7 @@ docs_for: lmctlhq/lmmagnum
 
 ## Start here
 
+- Read [durable-memory/index.md](durable-memory/index.md) first, then open the chapters relevant to your task.
 - `README.md` (gallery, usage), `examples/*.lms` (each regenerates an image), `scripts/install-hosts.sh`.
 - Docs: https://www.lmctl.com/tools/lmmagnum/
 
