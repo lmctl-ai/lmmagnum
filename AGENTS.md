@@ -2,6 +2,13 @@
 
 This is the public documentation and examples repository for `lmmagnum`, a static executable that drives Magnum from lmscript `_lmcode_` blocks (software rasterizer, PNG/PPM/STL/OBJ/PLY export). The implementation source is private (`lmctlhq/lmmagnum`); only README, `docs/`, `examples/` and `scripts/` live here.
 
+## Relationships
+
+```repo-map
+repo: lmctl-ai/lmmagnum
+docs_for: lmctlhq/lmmagnum
+```
+
 ## Start here
 
 - `README.md` (gallery, usage), `examples/*.lms` (each regenerates an image), `scripts/install-hosts.sh`.
